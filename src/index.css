@@ -333,6 +333,11 @@ mark.v { --hl: var(--hl-purple); --c: var(--purple); }
 .project-gh { color: var(--muted); display: inline-flex; transition: color 0.2s; }
 .project-gh:hover { color: var(--pink); }
 @media (max-width: 720px) { .projects-grid-banner, .projects-grid-small { grid-template-columns: 1fr; } }
+/* Si hay un número impar de banners, la primera tarjeta llena la fila en horizontal */
+@media (min-width: 721px) {
+  .projects-grid-banner .project:first-child:nth-last-child(odd) { grid-column: 1 / -1; flex-direction: row; }
+  .projects-grid-banner .project:first-child:nth-last-child(odd) .project-banner { flex: 0 0 50%; border-bottom: 0; border-right: 1px solid var(--line); }
+}
 
 /* Lightbox (siempre oscuro: es una sala de proyección) */
 .lightbox { position: fixed; inset: 0; z-index: 1000; background: rgba(10, 9, 16, 0.92); backdrop-filter: blur(0.75rem); display: flex; align-items: center; justify-content: center; padding: 1rem; }

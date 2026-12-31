@@ -211,6 +211,9 @@
     "screenshotsLabel": "View screenshots",
     "gradeLabel": "score",
     "items": {
+      "gigantes": {
+        "desc": "Website for the Giants and Big-Heads association of Cehegín, a traditional parade troupe: its history, its figures, membership sign-up and event registration with card payments. Behind it, a panel where the committee manages members, events and accounts, and checks people in by QR from their phones."
+      },
       "tablet": {
         "desc": "Turns the old tablet in the drawer into an always-on family panel: meals, agenda, tasks, shopping list and weather. Works on 2014 browsers, runs inside Home Assistant OS, and the family edits the lists from Telegram."
       },
@@ -241,6 +244,12 @@
     "next": "Next",
     "repo": "View repository",
     "play": "Get it on Google Play",
+    "gigantesSlides": [
+      "Home",
+      "The figures",
+      "Merch",
+      "Membership sign-up"
+    ],
     "tabletSlides": [
       "Panel",
       "Meal detail",

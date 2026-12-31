@@ -18,6 +18,7 @@ import screenshotMacos from '../assets/sabrosapp/screenshot-macos.png'
 import bannerDiatessaron from '../assets/banners/banner-diatessaron.png'
 import bannerSabrosapp from '../assets/banners/banner-sabrosapp.svg'
 import bannerCacalogo from '../assets/banners/banner-cacalogo.png'
+import bannerGigantes from '../assets/banners/banner-gigantes.webp'
 
 import cacalogoInicio    from '../assets/cacalogo/Screenshot_20260619_155251.png'
 import cacalogoNuevo     from '../assets/cacalogo/Screenshot_20260619_155327.png'
@@ -38,7 +39,12 @@ import tabletWeek      from '../assets/tablet/calendar-week.png'
 import tabletWork      from '../assets/tablet/work-week.png'
 import tabletTelegram  from '../assets/tablet/telegram-es.png'
 
-const DEVICE_LABEL = { android: 'Android', ios: 'iOS', macos: 'macOS', tablet: 'Tablet', telegram: 'Telegram' }
+import gigantesInicio   from '../assets/gigantes/inicio.webp'
+import gigantesComparsa from '../assets/gigantes/comparsa.webp'
+import gigantesMerchan  from '../assets/gigantes/merchan.webp'
+import gigantesAlta     from '../assets/gigantes/alta-socio.webp'
+
+const DEVICE_LABEL = { android: 'Android', ios: 'iOS', macos: 'macOS', tablet: 'Tablet', telegram: 'Telegram', web: 'Web' }
 
 const sabrosappSlides = [
   { src: screenshotAndroid,            device: 'android', label: 'Inicio'       },
@@ -73,8 +79,36 @@ const tabletSlides = [
   { src: tabletTelegram, device: 'telegram' },
 ]
 
+// Solo páginas públicas; las etiquetas salen de projects.gigantesSlides
+const gigantesSlides = [
+  { src: gigantesInicio,   device: 'web' },
+  { src: gigantesComparsa, device: 'web' },
+  { src: gigantesMerchan,  device: 'web' },
+  { src: gigantesAlta,     device: 'web' },
+]
+
 // Cada proyecto toma su descripción de projects.items[id] en es.json / en.json
 const PROJECTS_STATIC = [
+  {
+    id: 'gigantes',
+    title: 'Gigantes y Cabezudos de Cehegín',
+    banner: bannerGigantes,
+    bannerFit: 'top',
+    tags: ['TypeScript', 'Next.js', 'Supabase', 'Stripe', 'Cloudflare'],
+    links: [{ label: 'Live', href: 'https://gigantescehegin.org' }],
+    slides: gigantesSlides,
+    slideLabels: 'projects.gigantesSlides',
+  },
+  {
+    id: 'diatessaron',
+    title: 'Coro Diatessaron',
+    banner: bannerDiatessaron,
+    tags: ['Astro', 'Tailwind', 'Web', 'Música'],
+    links: [
+      { label: 'Live', href: 'https://corodiatessaron.es' },
+      { label: 'GitHub', href: 'https://github.com/lapencadev/Diatessaron' },
+    ],
+  },
   {
     id: 'tablet',
     title: 'Old Tablet Dashboard',
@@ -106,16 +140,6 @@ const PROJECTS_STATIC = [
       { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.lapencadev.cacalogo', icon: 'playstore' },
     ],
     slides: cacalogoSlides,
-  },
-  {
-    id: 'diatessaron',
-    title: 'Coro Diatessaron',
-    banner: bannerDiatessaron,
-    tags: ['Astro', 'Tailwind', 'Web', 'Música'],
-    links: [
-      { label: 'Live', href: 'https://corodiatessaron.es' },
-      { label: 'GitHub', href: 'https://github.com/lapencadev/Diatessaron' },
-    ],
   },
   {
     id: 'nlp',

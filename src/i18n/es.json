@@ -211,6 +211,9 @@
     "screenshotsLabel": "Ver capturas",
     "gradeLabel": "nota",
     "items": {
+      "gigantes": {
+        "desc": "Web para la asociación de Gigantes y Cabezudos de Cehegín: su historia, la comparsa, el alta de socios y la inscripción a eventos con pago con tarjeta. Por detrás, un panel para que la Junta lleve socios, eventos y cuentas, y pase lista con QR desde el móvil."
+      },
       "tablet": {
         "desc": "Convierte la tablet vieja del cajón en un panel familiar siempre encendido: menús, agenda, tareas, lista de la compra y el tiempo. Funciona en navegadores de 2014, corre dentro de Home Assistant OS y la familia edita las listas desde Telegram."
       },
@@ -241,6 +244,12 @@
     "next": "Siguiente",
     "repo": "Ver repositorio",
     "play": "Descargar en Google Play",
+    "gigantesSlides": [
+      "Inicio",
+      "La comparsa",
+      "Merchan",
+      "Alta de socio"
+    ],
     "tabletSlides": [
       "Panel",
       "Detalle de comida",
